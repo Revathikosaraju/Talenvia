@@ -1,0 +1,6 @@
+{
+  "name": "Talenvia",
+  "description": "Centralized multi-tenant HR and workforce management platform for startups and medium-sized companies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
