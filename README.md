@@ -44,11 +44,11 @@ Defined in `src/db/schema.ts`:
 
 1. Copy `.env.example` to `.env` and populate PostgreSQL connection parameters (`SQL_HOST`, `SQL_DB_NAME`, `SQL_USER`, `SQL_PASSWORD`, `SQL_ADMIN_USER`, `SQL_ADMIN_PASSWORD`).
 2. Ensure `firebase-applet-config.json` points to your Firebase project with Google Sign-In enabled.
-3. Install dependencies: `npm install`
-4. Push schema: `npx drizzle-kit push --config=src/db/drizzle.config.ts`
-5. Start development server: `npm run dev`
-6. Run type check: `npm run lint`
-7. Build production bundle: `npm run build`
+3. Install dependencies: `bun install --frozen-lockfile`
+4. Push schema: `bunx drizzle-kit push --config=src/db/drizzle.config.ts`
+5. Start development server: `bun run dev`
+6. Run type check: `bun run lint`
+7. Build production bundle: `bun run build`
 
 ## Safe Sample Workspace
 
